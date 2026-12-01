@@ -479,3 +479,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-11-27,3,IDXX,"IDEXX Laboratories, Inc.",719.23,719.23,-0.0,2026-11-28 03:40
 2026-11-27,4,VLTO,Veralto Corp,120.06,120.06,-0.0,2026-11-28 03:40
 2026-11-27,5,BBY,"Best Buy Co., Inc.",104.18,104.18,0.0,2026-11-28 03:40
+2026-12-01,1,MRNA,"Moderna, Inc.",243.8,,,
+2026-12-01,2,CRL,Charles River Laboratories Inte,346.64,,,
+2026-12-01,3,IDXX,"IDEXX Laboratories, Inc.",709.24,,,
+2026-12-01,4,OKTA,"Okta, Inc.",216.2,,,
+2026-12-01,5,ALLE,Allegion plc,191.13,,,
