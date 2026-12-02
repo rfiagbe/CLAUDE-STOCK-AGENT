@@ -483,9 +483,9 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-01,2,CRL,Charles River Laboratories Inte,346.64,346.64,0.0,2026-12-01 10:20
 2026-12-01,3,IDXX,"IDEXX Laboratories, Inc.",709.24,709.24,-0.0,2026-12-01 10:20
 2026-12-01,4,OKTA,"Okta, Inc.",216.2,216.2,-0.0,2026-12-01 10:20
-2026-12-01,5,ALLE,Allegion plc,191.13,,,
-2026-12-02,1,MRNA,"Moderna, Inc.",238.53,,,
-2026-12-02,2,CRL,Charles River Laboratories Inte,344.8,,,
-2026-12-02,3,OKTA,"Okta, Inc.",206.28,,,
-2026-12-02,4,PTC,PTC Inc.,196.35,,,
-2026-12-02,5,BBY,"Best Buy Co., Inc.",103.59,,,
+2026-12-01,5,ALLE,Allegion plc,191.13,189.95,-0.62,2026-12-02 17:12
+2026-12-02,1,MRNA,"Moderna, Inc.",238.53,252.1,5.69,2026-12-02 17:12
+2026-12-02,2,CRL,Charles River Laboratories Inte,344.8,362.61,5.17,2026-12-02 17:12
+2026-12-02,3,OKTA,"Okta, Inc.",206.28,211.6,2.58,2026-12-02 17:12
+2026-12-02,4,PTC,PTC Inc.,196.35,196.49,0.07,2026-12-02 17:12
+2026-12-02,5,BBY,"Best Buy Co., Inc.",103.59,104.06,0.45,2026-12-02 17:12
