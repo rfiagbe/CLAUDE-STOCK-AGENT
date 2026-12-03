@@ -489,8 +489,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-02,3,OKTA,"Okta, Inc.",206.28,211.6,2.58,2026-12-02 17:12
 2026-12-02,4,PTC,PTC Inc.,196.35,196.49,0.07,2026-12-02 17:12
 2026-12-02,5,BBY,"Best Buy Co., Inc.",103.59,104.06,0.45,2026-12-02 17:12
-2026-12-03,1,MRNA,"Moderna, Inc.",236.73,,,
-2026-12-03,2,OKTA,"Okta, Inc.",241.62,,,
-2026-12-03,3,PANW,"Palo Alto Networks, Inc.",468.5,,,
-2026-12-03,4,CRL,Charles River Laboratories Inte,363.68,,,
-2026-12-03,5,CRWD,"CrowdStrike Holdings, Inc.",270.64,,,
+2026-12-03,1,MRNA,"Moderna, Inc.",236.73,245.96,3.9,2026-12-03 21:17
+2026-12-03,2,OKTA,"Okta, Inc.",241.62,232.17,-3.91,2026-12-03 21:17
+2026-12-03,3,PANW,"Palo Alto Networks, Inc.",468.5,461.91,-1.41,2026-12-03 21:17
+2026-12-03,4,CRL,Charles River Laboratories Inte,363.68,359.54,-1.14,2026-12-03 21:17
+2026-12-03,5,CRWD,"CrowdStrike Holdings, Inc.",270.64,271.62,0.36,2026-12-03 21:17
