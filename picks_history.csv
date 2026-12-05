@@ -494,8 +494,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-03,3,PANW,"Palo Alto Networks, Inc.",468.5,461.91,-1.41,2026-12-03 21:17
 2026-12-03,4,CRL,Charles River Laboratories Inte,363.68,359.54,-1.14,2026-12-03 21:17
 2026-12-03,5,CRWD,"CrowdStrike Holdings, Inc.",270.64,271.62,0.36,2026-12-03 21:17
-2026-12-04,1,MRNA,"Moderna, Inc.",256.85,,,
-2026-12-04,2,OKTA,"Okta, Inc.",234.5,,,
-2026-12-04,3,PANW,"Palo Alto Networks, Inc.",466.51,,,
-2026-12-04,4,CRL,Charles River Laboratories Inte,363.46,,,
-2026-12-04,5,BIIB,Biogen Inc.,303.79,,,
+2026-12-04,1,MRNA,"Moderna, Inc.",256.85,253.34,-1.37,2026-12-05 03:16
+2026-12-04,2,OKTA,"Okta, Inc.",234.5,228.41,-2.6,2026-12-05 03:16
+2026-12-04,3,PANW,"Palo Alto Networks, Inc.",466.51,466.61,0.02,2026-12-05 03:16
+2026-12-04,4,CRL,Charles River Laboratories Inte,363.46,363.49,0.01,2026-12-05 03:16
+2026-12-04,5,BIIB,Biogen Inc.,303.79,301.54,-0.74,2026-12-05 03:16
