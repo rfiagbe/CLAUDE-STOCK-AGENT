@@ -504,3 +504,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-07,3,OKTA,"Okta, Inc.",228.41,208.74,-8.61,2026-12-08 07:22
 2026-12-07,4,CRL,Charles River Laboratories Inte,363.49,344.0,-5.36,2026-12-08 07:22
 2026-12-07,5,BIIB,Biogen Inc.,301.54,294.99,-2.17,2026-12-08 07:22
+2026-12-08,1,MRNA,"Moderna, Inc.",256.68,,,
+2026-12-08,2,SN,"SharkNinja, Inc.",254.95,,,
+2026-12-08,3,PANW,"Palo Alto Networks, Inc.",471.11,,,
+2026-12-08,4,OKTA,"Okta, Inc.",223.47,,,
+2026-12-08,5,BIIB,Biogen Inc.,300.06,,,
