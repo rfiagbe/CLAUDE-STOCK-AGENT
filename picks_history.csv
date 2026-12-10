@@ -509,3 +509,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-08,3,PANW,"Palo Alto Networks, Inc.",471.11,471.11,-0.0,2026-12-09 06:20
 2026-12-08,4,OKTA,"Okta, Inc.",223.47,223.47,0.0,2026-12-09 06:20
 2026-12-08,5,BIIB,Biogen Inc.,300.06,300.06,-0.0,2026-12-09 06:20
+2026-12-10,1,MRNA,"Moderna, Inc.",250.36,,,
+2026-12-10,2,SN,"SharkNinja, Inc.",248.93,,,
+2026-12-10,3,PANW,"Palo Alto Networks, Inc.",455.87,,,
+2026-12-10,4,PTC,PTC Inc.,196.85,,,
+2026-12-10,5,REGN,"Regeneron Pharmaceuticals, Inc.",1052.01,,,
