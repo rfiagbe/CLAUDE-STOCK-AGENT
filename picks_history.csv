@@ -519,3 +519,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-11,3,BIIB,Biogen Inc.,301.41,301.41,0.0,2026-12-11 11:20
 2026-12-11,4,REGN,"Regeneron Pharmaceuticals, Inc.",1035.6,1035.6,-0.0,2026-12-11 11:20
 2026-12-11,5,PANW,"Palo Alto Networks, Inc.",439.12,439.12,-0.0,2026-12-11 11:20
+2026-12-12,1,MRNA,"Moderna, Inc.",235.11,,,
+2026-12-12,2,SN,"SharkNinja, Inc.",241.23,,,
+2026-12-12,3,BIIB,Biogen Inc.,301.84,,,
+2026-12-12,4,REGN,"Regeneron Pharmaceuticals, Inc.",1041.1,,,
+2026-12-12,5,PANW,"Palo Alto Networks, Inc.",439.82,,,
