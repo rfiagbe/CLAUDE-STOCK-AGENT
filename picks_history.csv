@@ -522,15 +522,15 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-12,1,MRNA,"Moderna, Inc.",235.11,235.11,0.0,2026-12-12 11:39
 2026-12-12,2,SN,"SharkNinja, Inc.",241.23,241.23,-0.0,2026-12-12 11:39
 2026-12-12,3,BIIB,Biogen Inc.,301.84,301.84,-0.0,2026-12-12 11:39
-2026-12-12,4,REGN,"Regeneron Pharmaceuticals, Inc.",1041.1,,,
+2026-12-12,4,REGN,"Regeneron Pharmaceuticals, Inc.",1041.1,1024.26,-1.62,2026-12-15 15:54
 2026-12-12,5,PANW,"Palo Alto Networks, Inc.",439.82,439.82,0.0,2026-12-12 11:39
-2026-12-14,1,MRNA,"Moderna, Inc.",235.11,,,
-2026-12-14,2,SN,"SharkNinja, Inc.",241.23,,,
-2026-12-14,3,BIIB,Biogen Inc.,301.84,,,
-2026-12-14,4,REGN,"Regeneron Pharmaceuticals, Inc.",1041.1,,,
-2026-12-14,5,PANW,"Palo Alto Networks, Inc.",439.82,,,
-2026-12-15,1,PTC,PTC Inc.,196.45,,,
-2026-12-15,2,SN,"SharkNinja, Inc.",239.26,,,
-2026-12-15,3,BIIB,Biogen Inc.,300.32,,,
-2026-12-15,4,REGN,"Regeneron Pharmaceuticals, Inc.",1034.47,,,
-2026-12-15,5,PANW,"Palo Alto Networks, Inc.",430.13,,,
+2026-12-14,1,MRNA,"Moderna, Inc.",235.11,227.18,-3.38,2026-12-15 15:54
+2026-12-14,2,SN,"SharkNinja, Inc.",241.23,239.26,-0.82,2026-12-15 15:54
+2026-12-14,3,BIIB,Biogen Inc.,301.84,300.32,-0.5,2026-12-15 15:54
+2026-12-14,4,REGN,"Regeneron Pharmaceuticals, Inc.",1041.1,1034.47,-0.64,2026-12-15 15:54
+2026-12-14,5,PANW,"Palo Alto Networks, Inc.",439.82,430.13,-2.2,2026-12-15 15:54
+2026-12-15,1,PTC,PTC Inc.,196.45,196.56,0.06,2026-12-15 15:54
+2026-12-15,2,SN,"SharkNinja, Inc.",239.26,245.15,2.46,2026-12-15 15:54
+2026-12-15,3,BIIB,Biogen Inc.,300.32,296.43,-1.3,2026-12-15 15:54
+2026-12-15,4,REGN,"Regeneron Pharmaceuticals, Inc.",1034.47,1024.26,-0.99,2026-12-15 15:54
+2026-12-15,5,PANW,"Palo Alto Networks, Inc.",430.13,438.97,2.06,2026-12-15 15:54
