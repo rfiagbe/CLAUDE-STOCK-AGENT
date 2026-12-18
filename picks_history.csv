@@ -544,3 +544,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-17,3,PTC,PTC Inc.,196.61,196.49,-0.06,2026-12-18 01:09
 2026-12-17,4,PANW,"Palo Alto Networks, Inc.",462.97,455.27,-1.66,2026-12-18 01:09
 2026-12-17,5,BIIB,Biogen Inc.,297.09,298.86,0.6,2026-12-18 01:09
+2026-12-18,1,MRNA,"Moderna, Inc.",245.19,,,
+2026-12-18,2,SN,"SharkNinja, Inc.",250.28,,,
+2026-12-18,3,PANW,"Palo Alto Networks, Inc.",486.05,,,
+2026-12-18,4,PTC,PTC Inc.,196.52,,,
+2026-12-18,5,BIIB,Biogen Inc.,299.23,,,
