@@ -549,3 +549,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-18,3,PANW,"Palo Alto Networks, Inc.",486.05,487.45,0.29,2026-12-19 00:59
 2026-12-18,4,PTC,PTC Inc.,196.52,,,
 2026-12-18,5,BIIB,Biogen Inc.,299.23,298.74,-0.16,2026-12-19 00:59
+2026-12-21,1,MRNA,"Moderna, Inc.",245.66,,,
+2026-12-21,2,SN,"SharkNinja, Inc.",253.36,,,
+2026-12-21,3,P,"Everpure, Inc.",137.17,,,
+2026-12-21,4,PANW,"Palo Alto Networks, Inc.",493.26,,,
+2026-12-21,5,PLTR,Palantir Technologies Inc.,207.04,,,
