@@ -554,3 +554,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-21,3,P,"Everpure, Inc.",137.17,137.17,-0.0,2026-12-22 02:58
 2026-12-21,4,PANW,"Palo Alto Networks, Inc.",493.26,493.26,0.0,2026-12-22 02:58
 2026-12-21,5,PLTR,Palantir Technologies Inc.,207.04,207.04,-0.0,2026-12-22 02:58
+2026-12-22,1,MRNA,"Moderna, Inc.",245.66,,,
+2026-12-22,2,SN,"SharkNinja, Inc.",253.36,,,
+2026-12-22,3,P,"Everpure, Inc.",137.17,,,
+2026-12-22,4,PANW,"Palo Alto Networks, Inc.",493.26,,,
+2026-12-22,5,PLTR,Palantir Technologies Inc.,207.04,,,
