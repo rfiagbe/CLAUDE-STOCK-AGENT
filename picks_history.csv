@@ -564,3 +564,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-23,3,P,"Everpure, Inc.",138.61,136.57,-1.47,2026-12-24 02:10
 2026-12-23,4,PLTR,Palantir Technologies Inc.,207.07,205.75,-0.64,2026-12-24 02:10
 2026-12-23,5,REGN,"Regeneron Pharmaceuticals, Inc.",1041.72,1032.19,-0.91,2026-12-24 02:10
+2026-12-24,1,MRNA,"Moderna, Inc.",250.86,,,
+2026-12-24,2,P,"Everpure, Inc.",140.69,,,
+2026-12-24,3,PANW,"Palo Alto Networks, Inc.",500.95,,,
+2026-12-24,4,CBOE,"Cboe Global Markets, Inc.",373.37,,,
+2026-12-24,5,PTC,PTC Inc.,196.94,,,
