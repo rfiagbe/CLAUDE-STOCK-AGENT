@@ -574,8 +574,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-25,3,PANW,"Palo Alto Networks, Inc.",500.95,500.95,0.0,2026-12-26 01:58
 2026-12-25,4,CBOE,"Cboe Global Markets, Inc.",373.37,373.37,-0.0,2026-12-26 01:58
 2026-12-25,5,PTC,PTC Inc.,196.94,196.94,0.0,2026-12-26 01:58
-2026-12-28,1,PTC,PTC Inc.,196.95,,,
-2026-12-28,2,PANW,"Palo Alto Networks, Inc.",500.11,,,
-2026-12-28,3,GEN,Gen Digital Inc.,32.56,,,
-2026-12-28,4,REGN,"Regeneron Pharmaceuticals, Inc.",1040.0,,,
-2026-12-28,5,CBOE,"Cboe Global Markets, Inc.",375.5,,,
+2026-12-28,1,PTC,PTC Inc.,196.95,196.95,-0.0,2026-12-29 04:05
+2026-12-28,2,PANW,"Palo Alto Networks, Inc.",500.11,500.11,-0.0,2026-12-29 04:05
+2026-12-28,3,GEN,Gen Digital Inc.,32.56,32.56,0.0,2026-12-29 04:05
+2026-12-28,4,REGN,"Regeneron Pharmaceuticals, Inc.",1040.0,1040.0,0.0,2026-12-29 04:05
+2026-12-28,5,CBOE,"Cboe Global Markets, Inc.",375.5,375.5,0.0,2026-12-29 04:05
