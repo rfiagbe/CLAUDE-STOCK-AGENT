@@ -589,8 +589,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-30,3,OKTA,"Okta, Inc.",254.32,242.5,-4.65,2026-12-31 02:05
 2026-12-30,4,REGN,"Regeneron Pharmaceuticals, Inc.",1036.78,1048.05,1.09,2026-12-31 02:05
 2026-12-30,5,BIIB,Biogen Inc.,303.42,305.87,0.81,2026-12-31 02:05
-2026-12-31,1,MRNA,"Moderna, Inc.",255.09,,,
-2026-12-31,2,GEN,Gen Digital Inc.,34.62,,,
-2026-12-31,3,CBOE,"Cboe Global Markets, Inc.",383.51,,,
-2026-12-31,4,BIIB,Biogen Inc.,302.7,,,
-2026-12-31,5,PANW,"Palo Alto Networks, Inc.",514.9,,,
+2026-12-31,1,MRNA,"Moderna, Inc.",255.09,259.88,1.88,2027-01-01 02:21
+2026-12-31,2,GEN,Gen Digital Inc.,34.62,34.86,0.69,2027-01-01 02:21
+2026-12-31,3,CBOE,"Cboe Global Markets, Inc.",383.51,382.36,-0.3,2027-01-01 02:21
+2026-12-31,4,BIIB,Biogen Inc.,302.7,304.38,0.56,2027-01-01 02:21
+2026-12-31,5,PANW,"Palo Alto Networks, Inc.",514.9,522.92,1.56,2027-01-01 02:21
