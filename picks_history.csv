@@ -594,8 +594,8 @@ date,rank,ticker,name,pick_price,close_price,day_change_pct,updated_at
 2026-12-31,3,CBOE,"Cboe Global Markets, Inc.",383.51,382.36,-0.3,2027-01-01 02:21
 2026-12-31,4,BIIB,Biogen Inc.,302.7,304.38,0.56,2027-01-01 02:21
 2026-12-31,5,PANW,"Palo Alto Networks, Inc.",514.9,522.92,1.56,2027-01-01 02:21
-2027-01-01,1,MRNA,"Moderna, Inc.",255.01,,,
-2027-01-01,2,GEN,Gen Digital Inc.,34.59,,,
-2027-01-01,3,CBOE,"Cboe Global Markets, Inc.",384.87,,,
-2027-01-01,4,BIIB,Biogen Inc.,302.69,,,
-2027-01-01,5,PANW,"Palo Alto Networks, Inc.",514.17,,,
+2027-01-01,1,MRNA,"Moderna, Inc.",255.01,255.01,-0.0,2027-01-02 02:22
+2027-01-01,2,GEN,Gen Digital Inc.,34.59,34.59,0.0,2027-01-02 02:22
+2027-01-01,3,CBOE,"Cboe Global Markets, Inc.",384.87,384.87,-0.0,2027-01-02 02:22
+2027-01-01,4,BIIB,Biogen Inc.,302.69,302.69,0.0,2027-01-02 02:22
+2027-01-01,5,PANW,"Palo Alto Networks, Inc.",514.17,514.17,-0.0,2027-01-02 02:22
